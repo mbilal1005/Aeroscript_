@@ -14,7 +14,7 @@ statement
   ;
 
 moveStmt
-  : MOVE TO point optSpeed? optTime?
+  : MOVE TO POINTKW? point optSpeed? optTime?
   ;
 
 waitStmt
